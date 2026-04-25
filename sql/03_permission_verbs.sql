@@ -4,3 +4,6 @@ CREATE TABLE IF NOT EXISTS public.permission_verbs (
     description TEXT
 );
 
+INSERT INTO public.user_space_permissions (user_uri, space_uri, verb_uri) VALUES
+('user:alice', 'space:acme-projects', 'verb:read'),
+('user:alice', 'space:acme-projects', 'verb:write');
